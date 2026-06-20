@@ -1,0 +1,4 @@
+interface:
+  display_name: "Baserow Playwright Schema"
+  short_description: "Create and type Baserow tables safely"
+  default_prompt: "Use $baserow-playwright-schema to create Baserow tables from CSVs and convert field types through a logged-in browser."
